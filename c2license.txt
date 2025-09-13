@@ -1,0 +1,9 @@
+﻿License type: BUSINESS
+Product: Construct 2
+Licensed to: facejoys
+Email: lucasdjonatas@gmail.com
+Comment: With best wishes from Figgler [mrfiggler@gmail.com]
+Timestamp: 1488488181
+Hash: 1B40E852B1B38037642DB5F5FCD9A04E6D1D3ED86CDDFFA1
+
+This is PRIVATE license. Please TURN OFF "UPDATE CHECKING" in C2 preferences BEFORE USE!!!
